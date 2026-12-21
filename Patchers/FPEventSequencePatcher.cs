@@ -49,10 +49,6 @@ namespace Freedom_Planet_2_Tails_Mod.Patchers
                         // Swap to Sonic's animator depending on if we're Super or not.
                         animator.runtimeAnimatorController = tailsAssetBundle.LoadAsset<RuntimeAnimatorController>("Tails Event Animator");
                     }
-
-                    // DEBUG: Log the object, pose and move pose.
-                    if (animator.runtimeAnimatorController.name == "Tails Event Animator")
-                        consoleLog.LogDebug($"Object: {e.targetObject.name}\r\n\tPose: {e.pose}\r\n\tMove Pose: {e.movePose}");
                 }
             }
         }
