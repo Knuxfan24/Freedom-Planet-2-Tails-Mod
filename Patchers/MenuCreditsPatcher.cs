@@ -4,7 +4,7 @@
     {
         [HarmonyPostfix]
         [HarmonyPatch(typeof(MenuCredits), "Start")]
-        static void EditCredits(ref AudioClip[] ___castVoice, ref float ___normalSpeed)
+        static void EditCredits(ref AudioClip[] ___castVoice)
         {
             // If we're not Tails, then don't make the edits.
             if (FPSaveManager.character != tailsCharacterID)
